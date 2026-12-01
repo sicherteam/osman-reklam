@@ -1,6 +1,24 @@
 {
-  "updatedAt": "1.12.2026, 06:02:00",
+  "updatedAt": "1.12.2026, 16:01:56",
   "leads": [
+    {
+      "id": "lsa:2934759850:354713384",
+      "Musteri": "+436765161100",
+      "Telefon": "+436765161100",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_lawn_care",
+      "Konum": "Pfaffstätten",
+      "Tarih": "01.12.2026 15:53",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "354713384",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/354713384",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:2934759850:354294869",
       "Musteri": "+436604948138",
