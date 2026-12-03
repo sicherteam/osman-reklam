@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2.12.2026, 19:36:17",
+  "updatedAt": "3.12.2026, 13:01:43",
   "leads": [
+    {
+      "id": "lsa:2934759850:355488628",
+      "Musteri": "+4367764698094",
+      "Telefon": "+4367764698094",
+      "Telefon2": null,
+      "Hizmet": "cut_down_a_tree",
+      "Konum": "-",
+      "Tarih": "03.12.2026 12:52",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "355488628",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/355488628",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:2934759850:355231345",
       "Musteri": "+436641338497",
