@@ -1,13 +1,31 @@
 {
-  "updatedAt": "3.12.2026, 13:01:43",
+  "updatedAt": "3.12.2026, 15:36:48",
   "leads": [
+    {
+      "id": "lsa:2934759850:355515970",
+      "Musteri": "+436701847589",
+      "Telefon": "+436701847589",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_fencing_pro",
+      "Konum": "Eggenburg",
+      "Tarih": "03.12.2026 15:32",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "355515970",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/355515970",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:2934759850:355488628",
       "Musteri": "+4367764698094",
       "Telefon": "+4367764698094",
       "Telefon2": null,
       "Hizmet": "cut_down_a_tree",
-      "Konum": "-",
+      "Konum": "Wien",
       "Tarih": "03.12.2026 12:52",
       "Mesaj": "-",
       "conversations": [],
@@ -17,7 +35,8 @@
       "googleLeadId": "355488628",
       "googleLeadResource": "customers/2934759850/localServicesLeads/355488628",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:2934759850:355231345",
