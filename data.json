@@ -1,6 +1,24 @@
 {
-  "updatedAt": "10.12.2026, 06:06:35",
+  "updatedAt": "10.12.2026, 08:01:49",
   "leads": [
+    {
+      "id": "lsa:2934759850:356535329",
+      "Musteri": "+436503012512",
+      "Telefon": "+436503012512",
+      "Telefon2": null,
+      "Hizmet": "tree_trimming_and_pruning",
+      "Konum": "Niederösterreich",
+      "Tarih": "10.12.2026 07:59",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "356535329",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/356535329",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:2934759850:355515970",
       "Musteri": "+436701847589",
