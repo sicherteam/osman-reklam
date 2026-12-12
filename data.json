@@ -1,6 +1,31 @@
 {
-  "updatedAt": "12.12.2026, 10:01:48",
+  "updatedAt": "12.12.2026, 16:26:46",
   "leads": [
+    {
+      "id": "lsa:2934759850:357346782",
+      "Musteri": "Erich-Peter Kacerovsky",
+      "Telefon": "+4369918791140",
+      "Telefon2": null,
+      "Hizmet": "cut_down_a_tree",
+      "Konum": "Wien",
+      "Tarih": "12.12.2026 16:24",
+      "Mesaj": "Hallo, Baumfällung in Wien, 1230 Brändströmgasse / Föhre 40 Jahre alt wegen Käferbefall, 6 m ca groß, Stamm Durchmesser 100cm, mit/ohne Wurzelentfernung Bewilligung, Fällung, Abransport. Kv",
+      "conversations": [
+        {
+          "id": "3423875453",
+          "date": "2026-12-12 16:24:11.120118",
+          "time": "16:24",
+          "text": "Hallo, Baumfällung in Wien, 1230 Brändströmgasse / Föhre 40 Jahre alt wegen Käferbefall, 6 m ca groß, Stamm Durchmesser 100cm, mit/ohne Wurzelentfernung Bewilligung, Fällung, Abransport. Kv"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3423875453",
+      "telegramSent": true,
+      "googleLeadId": "357346782",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/357346782",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:2934759850:357238816",
       "Musteri": "+436769323228",
@@ -17,7 +42,8 @@
       "googleLeadId": "357238816",
       "googleLeadResource": "customers/2934759850/localServicesLeads/357238816",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:2934759850:356535329",
