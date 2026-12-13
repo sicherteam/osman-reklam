@@ -1,6 +1,31 @@
 {
-  "updatedAt": "13.12.2026, 08:57:04",
+  "updatedAt": "13.12.2026, 10:41:41",
   "leads": [
+    {
+      "id": "lsa:2934759850:357427086",
+      "Musteri": "+436601111966",
+      "Telefon": "+436601111966",
+      "Telefon2": null,
+      "Hizmet": "lay_turf",
+      "Konum": "Brunn am Gebirge",
+      "Tarih": "13.12.2026 10:39",
+      "Mesaj": "Hallo wir wohnen in Brunn am Gebirge in einer Genossenschaft und haben leider noch keinen Rasen. Wir möchten sich einen Rollrasen verlegen lassen, ca. 75 m2 bitte um einen Kostenvoranschlag mit Verlegung. Mfg. Maleczki",
+      "conversations": [
+        {
+          "id": "3423493912",
+          "date": "2026-12-13 10:39:25.424654",
+          "time": "10:39",
+          "text": "Hallo wir wohnen in Brunn am Gebirge in einer Genossenschaft und haben leider noch keinen Rasen. Wir möchten sich einen Rollrasen verlegen lassen, ca. 75 m2 bitte um einen Kostenvoranschlag mit Verlegung. Mfg. Maleczki"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3423493912",
+      "telegramSent": true,
+      "googleLeadId": "357427086",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/357427086",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:2934759850:357346782",
       "Musteri": "Erich-Peter Kacerovsky",
