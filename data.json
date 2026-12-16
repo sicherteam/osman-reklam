@@ -1,6 +1,31 @@
 {
-  "updatedAt": "16.12.2026, 16:05:03",
+  "updatedAt": "16.12.2026, 17:09:04",
   "leads": [
+    {
+      "id": "lsa:2934759850:357620279",
+      "Musteri": "+436765772372",
+      "Telefon": "+436765772372",
+      "Telefon2": null,
+      "Hizmet": "fence_design",
+      "Konum": "Gemeinde Bruck an der Leitha",
+      "Tarih": "16.12.2026 16:57",
+      "Mesaj": "Zaunreparatur",
+      "conversations": [
+        {
+          "id": "3425041388",
+          "date": "2026-12-16 16:57:16.886006",
+          "time": "16:57",
+          "text": "Zaunreparatur"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3425041388",
+      "telegramSent": true,
+      "googleLeadId": "357620279",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/357620279",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:2934759850:357578428",
       "Musteri": "Kunde",
