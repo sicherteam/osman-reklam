@@ -1,6 +1,24 @@
 {
-  "updatedAt": "18.12.2026, 09:47:34",
+  "updatedAt": "18.12.2026, 10:41:44",
   "leads": [
+    {
+      "id": "lsa:2934759850:358314336",
+      "Musteri": "+436763234600",
+      "Telefon": "+436763234600",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_lawn_care",
+      "Konum": "Retz",
+      "Tarih": "18.12.2026 10:36",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "358314336",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/358314336",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:2934759850:357958475",
       "Musteri": "+436645358463",
