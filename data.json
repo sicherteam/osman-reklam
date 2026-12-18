@@ -1,6 +1,24 @@
 {
-  "updatedAt": "18.12.2026, 03:40:31",
+  "updatedAt": "18.12.2026, 08:12:37",
   "leads": [
+    {
+      "id": "lsa:2934759850:357958475",
+      "Musteri": "+436645358463",
+      "Telefon": "+436645358463",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_lawn_care",
+      "Konum": "Neunkirchen",
+      "Tarih": "18.12.2026 08:08",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "357958475",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/357958475",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:2934759850:357620279",
       "Musteri": "+436765772372",
