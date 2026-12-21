@@ -1,6 +1,24 @@
 {
-  "updatedAt": "21.12.2026, 18:43:44",
+  "updatedAt": "21.12.2026, 20:17:19",
   "leads": [
+    {
+      "id": "lsa:2934759850:358470215",
+      "Musteri": "+436644327877",
+      "Telefon": "+436644327877",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_landscaper",
+      "Konum": "Retz",
+      "Tarih": "21.12.2026 20:11",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "358470215",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/358470215",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:2934759850:358314336",
       "Musteri": "+436763234600",
