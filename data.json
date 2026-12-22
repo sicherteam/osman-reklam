@@ -1,6 +1,24 @@
 {
-  "updatedAt": "22.12.2026, 05:26:32",
+  "updatedAt": "22.12.2026, 09:46:54",
   "leads": [
+    {
+      "id": "lsa:2934759850:358889596",
+      "Musteri": "+436643133010",
+      "Telefon": "+436643133010",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_lawn_care",
+      "Konum": "-",
+      "Tarih": "22.12.2026 09:43",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "358889596",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/358889596",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:2934759850:358470215",
       "Musteri": "+436644327877",
