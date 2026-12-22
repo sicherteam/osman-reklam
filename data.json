@@ -1,5 +1,5 @@
 {
-  "updatedAt": "22.12.2026, 09:46:54",
+  "updatedAt": "22.12.2026, 12:58:47",
   "leads": [
     {
       "id": "lsa:2934759850:358889596",
@@ -7,7 +7,7 @@
       "Telefon": "+436643133010",
       "Telefon2": null,
       "Hizmet": "xcat:service_area_business_lawn_care",
-      "Konum": "-",
+      "Konum": "Amstetten",
       "Tarih": "22.12.2026 09:43",
       "Mesaj": "-",
       "conversations": [],
@@ -17,7 +17,8 @@
       "googleLeadId": "358889596",
       "googleLeadResource": "customers/2934759850/localServicesLeads/358889596",
       "leadType": "PHONE_CALL",
-      "leadStatus": "NEW"
+      "leadStatus": "NEW",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:2934759850:358470215",
