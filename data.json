@@ -1,6 +1,24 @@
 {
-  "updatedAt": "25.12.2026, 16:49:57",
+  "updatedAt": "25.12.2026, 17:52:20",
   "leads": [
+    {
+      "id": "lsa:2934759850:359033711",
+      "Musteri": "+436766220405",
+      "Telefon": "+436766220405",
+      "Telefon2": null,
+      "Hizmet": "landscape_installations",
+      "Konum": "Niederösterreich",
+      "Tarih": "25.12.2026 17:44",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "359033711",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/359033711",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:2934759850:358889596",
       "Musteri": "+436643133010",
