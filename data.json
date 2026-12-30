@@ -1,6 +1,24 @@
 {
-  "updatedAt": "30.12.2026, 09:04:20",
+  "updatedAt": "30.12.2026, 09:51:42",
   "leads": [
+    {
+      "id": "lsa:2934759850:360050703",
+      "Musteri": "+436767561345",
+      "Telefon": "+436767561345",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_lawn_care",
+      "Konum": "Retz",
+      "Tarih": "30.12.2026 09:47",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "360050703",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/360050703",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "ACTIVE"
+    },
     {
       "id": "lsa:2934759850:359033711",
       "Musteri": "+436766220405",
