@@ -1,6 +1,24 @@
 {
-  "updatedAt": "30.12.2026, 11:26:53",
+  "updatedAt": "30.12.2026, 14:42:13",
   "leads": [
+    {
+      "id": "lsa:2934759850:360062934",
+      "Musteri": "+4369919204100",
+      "Telefon": "+4369919204100",
+      "Telefon2": null,
+      "Hizmet": "xcat:service_area_business_lawn_care",
+      "Konum": "Wien",
+      "Tarih": "30.12.2026 14:34",
+      "Mesaj": "-",
+      "conversations": [],
+      "conversationCount": 0,
+      "lastConversationId": null,
+      "telegramSent": true,
+      "googleLeadId": "360062934",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/360062934",
+      "leadType": "PHONE_CALL",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:2934759850:360002725",
       "Musteri": "Jakirul Islam",
@@ -24,7 +42,8 @@
       "googleLeadId": "360002725",
       "googleLeadResource": "customers/2934759850/localServicesLeads/360002725",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW"
+      "leadStatus": "NEW",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:2934759850:360050703",
