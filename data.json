@@ -1,6 +1,31 @@
 {
-  "updatedAt": "30.12.2026, 09:51:42",
+  "updatedAt": "30.12.2026, 11:26:53",
   "leads": [
+    {
+      "id": "lsa:2934759850:360002725",
+      "Musteri": "Jakirul Islam",
+      "Telefon": null,
+      "Telefon2": "01762944638",
+      "Hizmet": "xcat:service_area_business_tree_service",
+      "Konum": "Wien",
+      "Tarih": "30.12.2026 11:21",
+      "Mesaj": "Hello, Are negative Google reviews affecting your business? We help businesses remove policy-violating Google reviews through Google's official reporting process. Interested? Feel free to contact us! Revenue Engine Global 🌐 https://revenueengineglobal.com 📱 WhatsApp: https://wa.me/8801762944638",
+      "conversations": [
+        {
+          "id": "3427674942",
+          "date": "2026-12-30 11:21:06.686239",
+          "time": "11:21",
+          "text": "Hello, Are negative Google reviews affecting your business? We help businesses remove policy-violating Google reviews through Google's official reporting process. Interested? Feel free to contact us! Revenue Engine Global 🌐 https://revenueengineglobal.com 📱 WhatsApp: https://wa.me/8801762944638"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3427674942",
+      "telegramSent": true,
+      "googleLeadId": "360002725",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/360002725",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:2934759850:360050703",
       "Musteri": "+436767561345",
@@ -17,7 +42,8 @@
       "googleLeadId": "360050703",
       "googleLeadResource": "customers/2934759850/localServicesLeads/360050703",
       "leadType": "PHONE_CALL",
-      "leadStatus": "ACTIVE"
+      "leadStatus": "ACTIVE",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:2934759850:359033711",
