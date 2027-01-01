@@ -1,6 +1,31 @@
 {
-  "updatedAt": "1.1.2027, 12:30:48",
+  "updatedAt": "1.1.2027, 19:46:39",
   "leads": [
+    {
+      "id": "lsa:2934759850:360423408",
+      "Musteri": "+436765317987",
+      "Telefon": "+436765317987",
+      "Telefon2": null,
+      "Hizmet": "landscape_design",
+      "Konum": "Wien",
+      "Tarih": "01.01.2027 19:43",
+      "Mesaj": "Würde mich gerne bei ihnen bewerben um eine Stelle als Landschaftsgestaltung Mit freundlichen Grüßen Michael Repkofsky",
+      "conversations": [
+        {
+          "id": "3428626567",
+          "date": "2027-01-01 19:43:24.932527",
+          "time": "19:43",
+          "text": "Würde mich gerne bei ihnen bewerben um eine Stelle als Landschaftsgestaltung Mit freundlichen Grüßen Michael Repkofsky"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3428626567",
+      "telegramSent": true,
+      "googleLeadId": "360423408",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/360423408",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:2934759850:360062934",
       "Musteri": "+4369919204100",
