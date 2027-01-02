@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2.1.2027, 08:04:22",
+  "updatedAt": "2.1.2027, 10:56:43",
   "leads": [
+    {
+      "id": "lsa:2934759850:360483885",
+      "Musteri": "+436505664163",
+      "Telefon": "+436505664163",
+      "Telefon2": null,
+      "Hizmet": "tree_trimming_and_pruning",
+      "Konum": "Gerasdorf bei Wien",
+      "Tarih": "02.01.2027 10:53",
+      "Mesaj": "Sehr geehrte Damen und Herren, wir würden gerne unseren Kirschbaum zurück schneiden lassen. Er ist über 30 Jahre alt und wurde in den letzten Jahren kaum gestutzt. Adresse: Schanzenweg 29, Gersdorf Bitte um ein Angebot. Herzlichen Dank Christina Junek",
+      "conversations": [
+        {
+          "id": "3428729143",
+          "date": "2027-01-02 10:53:31.862383",
+          "time": "10:53",
+          "text": "Sehr geehrte Damen und Herren, wir würden gerne unseren Kirschbaum zurück schneiden lassen. Er ist über 30 Jahre alt und wurde in den letzten Jahren kaum gestutzt. Adresse: Schanzenweg 29, Gersdorf Bitte um ein Angebot. Herzlichen Dank Christina Junek"
+        }
+      ],
+      "conversationCount": 1,
+      "lastConversationId": "3428729143",
+      "telegramSent": true,
+      "googleLeadId": "360483885",
+      "googleLeadResource": "customers/2934759850/localServicesLeads/360483885",
+      "leadType": "MESSAGE",
+      "leadStatus": "NEW"
+    },
     {
       "id": "lsa:2934759850:360423408",
       "Musteri": "+436765317987",
