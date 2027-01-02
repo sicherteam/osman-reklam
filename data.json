@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2.1.2027, 10:56:43",
+  "updatedAt": "2.1.2027, 15:26:04",
   "leads": [
     {
       "id": "lsa:2934759850:360483885",
@@ -24,7 +24,8 @@
       "googleLeadId": "360483885",
       "googleLeadResource": "customers/2934759850/localServicesLeads/360483885",
       "leadType": "MESSAGE",
-      "leadStatus": "NEW"
+      "leadStatus": "NEW",
+      "isMessageUpdate": false
     },
     {
       "id": "lsa:2934759850:360423408",
